@@ -1,0 +1,4 @@
+Welcome to the GRF11shiva wiki!
+[Best Golf Rangefinder](https://golfrangefinder.review) basically send a safe laser beam to your intended target, once it sees the target, be it a flag on the green or some hazard you wish to find the distance of, the laser beam bounces off the target and back to your range finder. The time it takes for this action is measured and the result shown in seconds, on a through the lens LCD display. Usually referred to as an "in-view LCD display".
+
+For instance if you want to use a device just to play a round of golf with your friends and colleagues, it does not matter which device you choose. Laser Range Finders can measure the distance of most targets on a golf course, except it will not read round corners, they can only read distances of what you can see. There are some devices that will read the contours of the fairways and greens for you.
